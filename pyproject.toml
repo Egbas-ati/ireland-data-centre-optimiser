@@ -1,0 +1,5 @@
+[project]
+name="ireland-data-centre-optimiser"
+version="1.0.0"
+description="Ireland data centre cooling power carbon screening optimiser"
+requires-python=">=3.10"
