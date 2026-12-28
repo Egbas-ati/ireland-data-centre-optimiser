@@ -3,7 +3,13 @@
 ![Hero](assets/hero.svg)
 *Illustrative photorealistic render — not a real site.*
 
-**▶ Watch the narrated HD project presentation** — `assets/narrated_hd.mp4` (professional audio explains the engineering work, methods and headline results).
+**Watch narrated HD presentation**
+
+
+
+https://github.com/user-attachments/assets/50f882be-af51-47ac-a743-04135ad06197
+
+
 
 By **Atigbi Egbaseimokumor** — MSc Renewable & Sustainable Energy Engineering, BEng Marine Engineering · [GitHub](https://github.com/Egbas-ati)
 
